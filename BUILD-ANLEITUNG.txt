@@ -1,0 +1,10 @@
+Variante A (lokal, Windows/Mac/Linux):
+1. Java 21 und Gradle 9.2.1 installieren
+2. Im Projektordner: gradle build
+3. JAR: build/libs/nxy-client-0.3.0.jar (NICHT die -sources.jar)
+4. In den mods-Ordner legen, zusammen mit Fabric Loader 0.18.4 und Fabric API 0.141.1+1.21.11
+
+Variante B (ohne Installation, per GitHub):
+1. Neues GitHub-Repo anlegen, Projektinhalt hochladen
+2. Reiter "Actions" -> "Build JAR" -> Run workflow
+3. Fertige JAR unter "Artifacts" herunterladen
